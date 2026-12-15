@@ -176,22 +176,6 @@ The SQL file is written for **MySQL** and includes database/table creation plus 
 3. Import `spotify-top-50-world-cleaned.csv` into the `spotify_top_50` table using **Table Data Import Wizard**.
 4. Run the analysis queries in the SQL file.
 
-## 🖥️ Power BI Dashboard Preview
-
-The report contains four pages. These screenshots show the dashboard layout and visuals.
-
-### 🏠 Home
-![Spotify Dashboard - Home](dashboard_screenshots/Home.webp)
-
-### 📊 Overview
-![Spotify Dashboard - Overview](dashboard_screenshots/Overview.webp)
-
-### 🎤 Artists
-![Spotify Dashboard - Artists](dashboard_screenshots/Artists.webp)
-
-### 🎵 Songs
-![Spotify Dashboard - Songs](dashboard_screenshots/Songs.webp)
-
 ## 📊 Power BI Dashboard
 
 The project includes the Power BI report built from the supplied Spotify dataset.
