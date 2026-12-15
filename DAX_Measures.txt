@@ -1,0 +1,63 @@
+-- Create these measures in the '_Measures' table.
+-- Dataset table name: 'Top-50-World'
+
+Total Chart Entries =
+COUNTROWS('Top-50-World')
+
+Distinct Songs =
+DISTINCTCOUNT('Top-50-World'[song])
+
+Distinct Artists =
+DISTINCTCOUNT('Top-50-World'[artist])
+
+Average Popularity =
+AVERAGE('Top-50-World'[popularity])
+
+Highest Popularity =
+MAX('Top-50-World'[popularity])
+
+Lowest Popularity =
+MIN('Top-50-World'[popularity])
+
+Best Chart Position =
+MIN('Top-50-World'[position])
+
+Average Chart Position =
+AVERAGE('Top-50-World'[position])
+
+Average Duration (Minutes) =
+DIVIDE(AVERAGE('Top-50-World'[duration_ms]), 60000)
+
+Explicit Chart Entries =
+CALCULATE([Total Chart Entries], 'Top-50-World'[is_explicit] = TRUE())
+
+Non-Explicit Chart Entries =
+CALCULATE([Total Chart Entries], 'Top-50-World'[is_explicit] = FALSE())
+
+Explicit Entry Percentage =
+DIVIDE([Explicit Chart Entries], [Total Chart Entries], 0)
+
+Non-Explicit Entry Percentage =
+DIVIDE([Non-Explicit Chart Entries], [Total Chart Entries], 0)
+
+Album-Type Chart Entries =
+CALCULATE([Total Chart Entries], 'Top-50-World'[album_type] = "album")
+
+Single-Type Chart Entries =
+CALCULATE([Total Chart Entries], 'Top-50-World'[album_type] = "single")
+
+Average Tracks per Album =
+AVERAGE('Top-50-World'[total_tracks])
+
+-- Optional calculated columns
+Duration (Minutes) =
+DIVIDE('Top-50-World'[duration_ms], 60000)
+
+Chart Year =
+YEAR('Top-50-World'[date])
+
+Chart Month =
+FORMAT('Top-50-World'[date], "MMM")
+
+Chart Month Number =
+MONTH('Top-50-World'[date])
