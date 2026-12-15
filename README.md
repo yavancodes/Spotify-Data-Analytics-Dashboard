@@ -6,17 +6,26 @@
 
 **Exploring chart performance, popular songs, artists, and music trends using Excel, Python, SQL, and Power BI.**
 
-### 🏠 Home Page
-<img src="./dashboard_screenshots/Home.png" width="100%">
 
-### 📈 Overview Page
-<img src="./dashboard_screenshots/Overview.png" width="100%">
+## 📊 Power BI Dashboard Preview
 
-### 🎤 Artists Page
-<img src="./dashboard_screenshots/Artists.png" width="100%">
+### 🏠 1. Home Page
+![Home Page](./Home.png)
 
-### 🎧 Songs Page
-<img src="./dashboard_screenshots/Songs.png" width="100%">
+---
+
+### 📈 2. Overview Page
+![Overview Page](./Overview.png)
+
+---
+
+### 🎤 3. Artists Page
+![Artists Page](./Artists.png)
+
+---
+
+### 🎧 4. Songs Page
+![Songs Page](./Songs.png)
 
 </div>
 
