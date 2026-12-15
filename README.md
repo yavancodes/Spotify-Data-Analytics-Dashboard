@@ -6,10 +6,17 @@
 
 **Exploring chart performance, popular songs, artists, and music trends using Excel, Python, SQL, and Power BI.**
 
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+### 🏠 Home Page
+<img src="./dashboard_screenshots/Home.png" width="100%">
+
+### 📈 Overview Page
+<img src="./dashboard_screenshots/Overview.png" width="100%">
+
+### 🎤 Artists Page
+<img src="./dashboard_screenshots/Artists.png" width="100%">
+
+### 🎧 Songs Page
+<img src="./dashboard_screenshots/Songs.png" width="100%">
 
 </div>
 
