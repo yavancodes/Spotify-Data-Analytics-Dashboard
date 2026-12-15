@@ -1,0 +1,7 @@
+# Spotify Top 50 Worldwide - Project Requirements
+# Install with: pip install -r requirements.txt
+
+pandas
+numpy
+matplotlib
+openpyxl
